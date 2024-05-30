@@ -2,7 +2,7 @@ Welcome to the api_documentation_writing_sample wiki!
 
 This is the technical writing portfolio of Stacey Charters.
 
-# Samples Stripe API Documentation 
+# Sample Stripe API Documentation 
 ## Introduction 
 -> What is Stripe; What's this API all about; Use this API for... financial management of online stores...
 
