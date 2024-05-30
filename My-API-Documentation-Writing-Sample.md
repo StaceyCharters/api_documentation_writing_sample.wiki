@@ -31,4 +31,25 @@ As a developer, you can:
 - Upload files
 
 
+# Request Data
+Use these common HTTP methods when requesting data using the API
+
+## Retrieve balance
+End-point for this `GET` operation:
+`{{baseUrl}}/v1/balance`
+
+Responses will return standard code.
+
+Example:
+```
+{`
+    `"error": {`
+        `"message": "Invalid API Key provided: <BearerT*ken>",`
+        `"type": "invalid_request_error"`
+    `}`
+`}
+```
+
+
+
 
